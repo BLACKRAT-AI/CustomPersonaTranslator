@@ -10,6 +10,8 @@ Download or clone the complete repository, then double-click **CPT.exe**. Keep t
 
 ```text
 CPT.exe       Start the app
+LICENSE.md    License (noncommercial)
+COMMERCIAL.md Commercial licensing
 README.md     This guide
 dev/          Source, tests, build scripts, and packaged app
 ```
@@ -42,3 +44,7 @@ powershell -File scripts/build-root.ps1
 The last command rebuilds both the top-level launcher and `dev/app`. Close the packaged app before replacing its executable. Downloaded models, local runtimes, logs, and ordinary build output are excluded from Git.
 
 See [development notes](dev/README.md) and [change notes](dev/docs/) for implementation details and known limitations. Passing automated checks does not guarantee that every desktop action or voice request will succeed.
+
+## License
+
+Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Selling it or any other commercial use requires a separate commercial license from BLACKRAT, which may include a royalty. See [COMMERCIAL.md](COMMERCIAL.md).
