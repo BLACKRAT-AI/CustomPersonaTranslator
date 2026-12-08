@@ -20,7 +20,7 @@ Requires Windows x64 and WebView2. The packaged app includes the .NET runtime. S
 
 On first use, configure the agent in Settings, set its trigger phrases, and choose a persona. Voice-clone settings offer **Original Chatterbox** and **Chatterbox Turbo**. Use **Listen to reference** and **Preview voice** to compare your clips with generated speech. Turbo can generate speech faster, but speed and voice likeness vary by hardware and reference audio. First model loading takes longer.
 
-Your settings, imported clips, and saved personas live in `%LOCALAPPDATA%\CustomPersonaTranslator`. Updating the program does not require deleting that folder. The sample personas in the repository are separate from your personal saved settings.
+Your settings, imported clips, and saved personas live in `%LOCALAPPDATA%\CustomPersonaTranslator`. Updating the program does not require deleting that folder. The example personas that come with the app are copied into that folder on first run; they never overwrite a persona you have already saved.
 
 ## Personal project / use at your own risk
 
@@ -48,3 +48,5 @@ See [development notes](dev/README.md) and [change notes](dev/docs/) for impleme
 ## License
 
 Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Selling it or any other commercial use requires a separate commercial license from BLACKRAT, which may include a royalty. See [COMMERCIAL.md](COMMERCIAL.md).
+
+The example personas that come with the app, including their voice samples and images, are for example use only. They may not be sold or distributed. See [dev/personas/NOTICE.md](dev/personas/NOTICE.md).

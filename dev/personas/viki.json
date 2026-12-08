@@ -25,8 +25,9 @@
     "engine": "chatterbox",
     "voiceRef": "en_US-amy-medium",
     "speed": 0.95,
-    "pitch": 1.0,
-    "voiceSampleFile": "voice-samples/viki.wav"
+    "pitch": 1,
+    "voiceSampleFile": "voice-samples/viki.wav",
+    "cloneModel": "turbo"
   },
   "visual": {
     "imageFile": "avatars/viki.jpg",
@@ -35,7 +36,9 @@
     "waveformStyle": "rings",
     "idleAnimation": "pulse"
   },
-  "ioProviders": ["local"],
+  "ioProviders": [
+    "local"
+  ],
   "filterMode": 1,
   "announceSkippedBlocks": true,
   "showTranscriptPanel": false
