@@ -29,6 +29,9 @@
     <Content Include="..\..\personas\voice-samples\**\*.*" Link="personas\voice-samples\%(RecursiveDir)%(Filename)%(Extension)">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="..\..\personas\NOTICE.md" Link="personas\NOTICE.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="..\..\personas\avatars\**\*.*" Link="personas\avatars\%(RecursiveDir)%(Filename)%(Extension)">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

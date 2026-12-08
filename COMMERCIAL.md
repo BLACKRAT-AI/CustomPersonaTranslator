@@ -6,4 +6,6 @@ Any commercial use needs a separate written commercial license from BLACKRAT. Co
 
 To request a commercial license, open an issue titled "Commercial license request" at https://github.com/BLACKRAT-AI/CustomPersonaTranslator/issues, or contact the BLACKRAT-AI account on GitHub.
 
+The example personas in `dev/personas` are not offered under any license, commercial or otherwise. They may not be sold or distributed. See [dev/personas/NOTICE.md](dev/personas/NOTICE.md).
+
 Third-party software, models and assets used by this project keep their own licenses.

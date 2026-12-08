@@ -28,7 +28,8 @@
     "voiceRef": "en_US-amy-medium",
     "speed": 0.92,
     "pitch": 0.9,
-    "voiceSampleFile": "voice-samples/e102_gamma.wav"
+    "voiceSampleFile": "voice-samples/e102_gamma.wav",
+    "cloneModel": "turbo"
   },
   "visual": {
     "imageFile": "avatars/e102_gamma.png",
@@ -37,7 +38,9 @@
     "waveformStyle": "bars",
     "idleAnimation": "scan"
   },
-  "ioProviders": ["local"],
+  "ioProviders": [
+    "local"
+  ],
   "filterMode": 0,
   "announceSkippedBlocks": true,
   "showTranscriptPanel": false

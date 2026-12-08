@@ -2,6 +2,8 @@ Required Notice: Copyright (c) 2026 BLACKRAT (https://github.com/BLACKRAT-AI)
 
 Required Notice: Commercial use requires a separate written commercial license from BLACKRAT. See COMMERCIAL.md.
 
+Required Notice: The example personas in dev/personas (voice samples, avatars, prompts and quotes) are for example use only, are not covered by this license, and may not be sold or distributed. See dev/personas/NOTICE.md.
+
 # PolyForm Noncommercial License 1.0.0
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
